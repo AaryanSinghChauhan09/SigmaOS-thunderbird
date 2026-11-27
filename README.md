@@ -10,3 +10,9 @@ sigmaos-thunderbird --help
 ```
 ## License
 GPL-3.0-or-later
+
+## See Also
+
+Related SigmaOS **email** repositories:
+
+- [SigmaOS-mailspring](../SigmaOS-mailspring/README.md) — Mailspring email client integration for SigmaOS
