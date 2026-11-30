@@ -86,4 +86,40 @@ mod tests {
         // Assert
         assert!(matches!(result, Err(ThunderbirdError::DuplicateAccount(_))));
     }
+
+    #[test]
+    fn test_account_type_values_aaa() {
+        // Arrange / Assert
+        assert_eq!(AccountType::IMAP, AccountType::IMAP);
+        assert_ne!(AccountType::POP3, AccountType::SMTP);
+    }
+
+    #[test]
+    fn test_account_not_default_initially_aaa() {
+        // Arrange / Act
+        let a = ThunderbirdAccount::new("id1", "u@x.com", "imap.x.com", AccountType::IMAP).unwrap();
+        // Assert
+        assert!(!a.is_default);
+        assert_eq!(a.server, "imap.x.com");
+    }
+
+    #[test]
+    fn test_get_account_not_found_aaa() {
+        // Arrange
+        let mgr = ThunderbirdManager::new();
+        // Act / Assert
+        assert!(matches!(mgr.get_account("missing"), Err(ThunderbirdError::AccountNotFound(_))));
+    }
+
+    #[test]
+    fn test_multiple_accounts_listed_aaa() {
+        // Arrange
+        let mut mgr = ThunderbirdManager::new();
+        // Act
+        mgr.add_account(ThunderbirdAccount::new("a", "a@x.com", "s", AccountType::IMAP).unwrap()).unwrap();
+        mgr.add_account(ThunderbirdAccount::new("b", "b@x.com", "s", AccountType::POP3).unwrap()).unwrap();
+        // Assert
+        assert_eq!(mgr.list_accounts().len(), 2);
+    }
+
 }
