@@ -1,6 +1,6 @@
 ---
 name: sigmaos-thunderbird-maintenance
-description: Maintain SigmaOS-thunderbird (system): Thunderbird email client integration for SigmaOS
+description: "Maintain SigmaOS-thunderbird (system): Thunderbird email client integration for SigmaOS"
 ---
 
 # SigmaOS-thunderbird Maintenance & Parity Skill
