@@ -15,4 +15,4 @@ GPL-3.0-or-later
 
 Related SigmaOS **email** repositories:
 
-- [SigmaOS-mailspring](../SigmaOS-mailspring/README.md) — Mailspring email client integration for SigmaOS
+- [SigmaOS-mailspring](https://github.com/AaryanSinghChauhan09/SigmaOS-mailspring) — Mailspring email client integration for SigmaOS
