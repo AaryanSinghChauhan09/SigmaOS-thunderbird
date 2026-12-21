@@ -3,3 +3,6 @@ name = "SigmaOS-thunderbird"
 version = "0.1.0"
 category = "email"
 description = "Thunderbird email client integration for SigmaOS"
+
+[maturity]
+status = "implemented"
