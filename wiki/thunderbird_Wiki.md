@@ -6,7 +6,7 @@ Thunderbird email client integration for SigmaOS
 
 SigmaOS-thunderbird is a SigmaOS component. **Category:** email
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-thunderbird`
 
 **Depends on:** (none)
 
