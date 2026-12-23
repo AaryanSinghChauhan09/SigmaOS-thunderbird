@@ -1,9 +1,9 @@
 # SigmaOS-thunderbird
 
 - **Description:** Thunderbird email client integration for SigmaOS
-- **Language:** Rust · **Maturity:** implemented
+- **Language:** Rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~270 non-empty LOC
-- **Tests:** none detected
+- **Tests:** inline/unit tests detected
 - **Provides:** `sigmaos-thunderbird`
 
 ## CLI
